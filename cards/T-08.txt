@@ -1,0 +1,3 @@
+Card: T-08
+Title: View Order Total
+Description: As a customer, I want to see the total price so that I know my cost.
